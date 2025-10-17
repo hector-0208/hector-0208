@@ -1,4 +1,4 @@
-## Hi there 👋
+[![An image of @hector0208's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/hector0208)](https://holopin.io/@hector0208)
 
 <!--
 **hector-0208/hector-0208** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
